@@ -11,3 +11,5 @@ Below the search form editor you can specify where on your desktop you want to s
 SearchBooster distinguishes between a temporary and a persistent index. The persistent index can be modified intuitively via the "Properties"-button in the top right corner of the SearchBooster GUI.
 
 When you search without specifying any search paths you will automatically search in the whole persistent index. Otherwise the paths specified will be searched in for results. If a path to be searched in is not contained in the persistent index, it will become part of the temporary one. All temporary indexed files will be lost at the end of the program.
+
+![GUI](https://raw.githubusercontent.com/siko1056/searchbooster/master/res/Search_booster_screenshot.jpg)
