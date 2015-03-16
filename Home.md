@@ -1,8 +1,8 @@
-= Introduction =
+# Introduction
 
 SearchBooster is an advanced desktop document search tool. It provides a configurable search index and an advanced search form.
 
-= How to use =
+# How to use
 
 Start after downloading [https://searchbooster.googlecode.com/files/SearchBooster.jar SearchBooster.jar] to open the SearchBooster GUI. On the top left of the window you will find the search form editor, where you can refine the search parameters with standard logic operators like AND, OR. Additionally it is possible to store a build search request.
 
